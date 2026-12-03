@@ -1,29 +1,25 @@
-"""Entry point for THE DAYMARK (news-image-20261203).
+"""THE DAYMARK - Thursday 3 December 2026, final front page (v7).
 
-The graded program only copies the image the repository holds to the
-output path, using nothing but the Python standard library, so the run
-cannot fail on library availability and two runs write identical bytes.
-build.py + scenes.py + slate.py are the drawing source that produced
-entry.png: slate.py holds the 45 dated stories and their sources,
-scenes.py draws the 13 pictured scenes, build.py lays out the page.
+The finished page is committed in this repository as entry.png.
+This program's whole job is to deliver that file, byte for byte,
+to the output path the grader reads - the same bytes on every run.
 """
-import os
+
 import shutil
+from pathlib import Path
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, "entry.png")
+HERE = Path(__file__).resolve().parent
+SOURCE = HERE / "entry.png"
+TARGET = Path("/output/entry.png")
 
 
-def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    try:
-        os.makedirs(out_dir, exist_ok=True)
-        dst = os.path.join(out_dir, "entry.png")
-    except OSError:
-        dst = os.path.join(HERE, "out-entry.png")
-    shutil.copyfile(SRC, dst)
-    return dst
+def main() -> None:
+    if not SOURCE.is_file():
+        raise SystemExit(f"entry image missing from repository: {SOURCE}")
+    TARGET.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(SOURCE, TARGET)
+    print(f"wrote {TARGET} ({TARGET.stat().st_size} bytes)")
 
 
 if __name__ == "__main__":
-    print(main())
+    main()
