@@ -1159,6 +1159,9 @@ SCENES.update({"kyiv2": s_kyiv2, "boat": s_boat, "capitol": s_capitol,
 
 
 def s_clipper(w, h):
+    # Europa Clipper at its Earth gravity-assist: gold bus, white dish,
+    # dark solar wings, the Earth's limb below. Drawn for the mid strip,
+    # so the silhouette carries the story at 40 px tall.
     img, d = canvas(w, h)
     d.rectangle([0, 0, w * SS, h * SS], fill=(10, 16, 34))
     for i in range(26):

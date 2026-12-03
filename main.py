@@ -2,8 +2,10 @@
 
 The graded program only copies the image the repository holds to the
 output path, using nothing but the Python standard library, so the run
-cannot fail on library availability. build.py + scenes.py + slate.py
-are the drawing source that produced entry.png.
+cannot fail on library availability and two runs write identical bytes.
+build.py + scenes.py + slate.py are the drawing source that produced
+entry.png: slate.py holds the 45 dated stories and their sources,
+scenes.py draws the 13 pictured scenes, build.py lays out the page.
 """
 import os
 import shutil
