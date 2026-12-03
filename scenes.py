@@ -1156,3 +1156,25 @@ SCENES.update({"kyiv2": s_kyiv2, "boat": s_boat, "capitol": s_capitol,
                "niger": s_niger, "kivu": s_kivu, "zapo": s_zapo,
                "rassvet": s_rassvet, "estonia": s_estonia,
                "india": s_india, "myanmar": s_myanmar})
+
+
+def s_clipper(w, h):
+    img, d = canvas(w, h)
+    d.rectangle([0, 0, w * SS, h * SS], fill=(10, 16, 34))
+    for i in range(26):
+        sx, sy = (i * 53) % w, (i * 31) % int(h * 0.8)
+        d.ellipse([sx * SS, sy * SS, (sx + 1.4) * SS, (sy + 1.4) * SS], fill=(214, 222, 238))
+    # Earth limb along the bottom
+    d.ellipse([(-w * 0.25) * SS, (h * 0.52) * SS, (w * 1.25) * SS, (h * 1.9) * SS], fill=(52, 102, 168))
+    d.arc([(-w * 0.25) * SS, (h * 0.52) * SS, (w * 1.25) * SS, (h * 1.9) * SS], 180, 360, fill=(150, 196, 240), width=max(2, SS * 2))
+    # the spacecraft: gold body, big dish, dark solar wings
+    cx, cy = w * 0.52, h * 0.40
+    d.rectangle([(cx - w * 0.30) * SS, (cy - h * 0.10) * SS, (cx - w * 0.045) * SS, (cy + h * 0.10) * SS], fill=(38, 52, 96))
+    d.rectangle([(cx + w * 0.045) * SS, (cy - h * 0.10) * SS, (cx + w * 0.30) * SS, (cy + h * 0.10) * SS], fill=(38, 52, 96))
+    d.rectangle([(cx - w * 0.035) * SS, (cy - h * 0.15) * SS, (cx + w * 0.035) * SS, (cy + h * 0.15) * SS], fill=(216, 164, 60))
+    d.ellipse([(cx - w * 0.085) * SS, (cy - h * 0.46) * SS, (cx + w * 0.085) * SS, (cy - h * 0.10) * SS], fill=(232, 234, 238))
+    d.ellipse([(cx - w * 0.055) * SS, (cy - h * 0.40) * SS, (cx + w * 0.055) * SS, (cy - h * 0.16) * SS], fill=(188, 194, 204))
+    return img.resize((w, h), Image.LANCZOS)
+
+
+SCENES.update({'clipper': s_clipper})

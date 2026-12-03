@@ -15,8 +15,8 @@
 TOP_LEFT = "THE DAYMARK \u2014 THE WORLD IN ONE DAY"
 TOP_RIGHT = "45 STORIES \u00b7 10 REGIONS \u00b7 20 SOURCES \u00b7 ALL FROM THURSDAY 3 DECEMBER 2026"
 TITLE = "Thursday 3 December 2026"
-KICKER = ("Kyiv counts 25 dead as strikes hit the German embassy \u00b7 224 die in a boat off "
-          "Mauritania \u00b7 Epstein files bill reaches Trump\u2019s desk")
+KICKER = ('Kyiv counts 25 dead as strikes hit the German embassy \u00b7 224 die in a boat off '
+          'Mauritania \u00b7 Kim ends Beijing visit with a pledge from Xi')
 
 REGIONS = [
     ('EUROPE', 6, '#274b8f'),
@@ -59,11 +59,14 @@ HEROES = [
 ]
 
 MIDS = [
-    ('capitol', 4, 'WASHINGTON', 'CONFIRMED', 'TO TRUMP’S DESK', 'N. AMERICA · LAW', 'Epstein Files Bill Passes Congress', 'The Senate voted unanimously, the House 419–4; the bill goes to President Trump’s desk.', 'AP'),
-    ('un', 5, 'LEBANON', 'OFFICIAL', 'UN REPORT', 'MIDDLE EAST · WAR', 'UN: Grounds to Believe War Crimes in Lebanon', 'The UN rights report finds reasonable grounds; Hezbollah attacks also war crimes. Israel rejects it.', 'UN OHCHR · NPR'),
-    ('hormuz', 6, 'HORMUZ', 'CLAIM', 'BRENT TOPS $96', 'MIDDLE EAST · WAR', 'Iran’s Guards Claim Mine Hits on Tankers', 'The Guards say mines struck tankers in the strait; the US says none was hit. The claim alone drove Brent above $96.', 'IRGC · Reuters'),
-    ('nvidia', 7, 'WASHINGTON', 'REPORTED', '12 HOURS', 'N. AMERICA · TECH', 'Nvidia’s Huang Endures 12 Hours of Questions', 'Republicans called the CEO evasive, guilty of “willful blindness” over chips reaching China.', 'BBC · The Hill'),
-    ('niger', 8, 'NIGER STATE', 'REPORTED', '40+ KILLED', 'AFRICA · WAR', 'Bandits Raid Niger State Villages', 'Gunmen swept through villages in Niger State, killing more than forty. Hundreds are missing, many feared abducted.', 'Wire reports'),
+    ('clipper', 4, 'DEEP SPACE', 'REPORTED', 'EARTH FLYBY TONIGHT', 'GLOBAL \u00b7 SPACE',
+     'Europa Clipper Flies by Earth Tonight',
+     'NASA\u2019s Europa Clipper swings past Earth for a gravity assist, on its way to hunt for a hidden ocean under Europa\u2019s ice.',
+     'NASA'),
+    ('un', 5, 'LEBANON', 'OFFICIAL', 'UN REPORT', 'MIDDLE EAST \u00b7 WAR', 'UN: Grounds to Believe War Crimes in Lebanon', 'The UN rights report finds reasonable grounds; Hezbollah attacks also war crimes. Israel rejects it.', 'UN OHCHR \u00b7 NPR'),
+    ('hormuz', 6, 'HORMUZ', 'CLAIM', 'BRENT TOPS $96', 'MIDDLE EAST \u00b7 WAR', 'Iran\u2019s Guards Claim Mine Hits on Tankers', 'The Guards say mines struck tankers in the strait; the US says none was hit. The claim alone drove Brent above $96.', 'IRGC \u00b7 Reuters'),
+    ('nvidia', 7, 'WASHINGTON', 'REPORTED', '12 HOURS', 'N. AMERICA \u00b7 TECH', 'Nvidia\u2019s Huang Endures 12 Hours of Questions', 'Republicans called the CEO evasive, guilty of \u201cwillful blindness\u201d over chips reaching China.', 'BBC \u00b7 The Hill'),
+    ('niger', 8, 'NIGER STATE', 'REPORTED', '40+ KILLED', 'AFRICA \u00b7 WAR', 'Bandits Raid Niger State Villages', 'Gunmen swept through villages in Niger State, killing more than forty. Hundreds are missing, many feared abducted.', 'Wire reports'),
     ('kivu', 9, 'SOUTH KIVU', 'REPORTED', 'THOUSANDS FLEE', 'AFRICA · WAR', 'Kabila-Led Rebels Seize Villages', 'Rebels loyal to ex-president Kabila took villages across South Kivu. Thousands crossed into Burundi ahead of them.', 'Wire reports'),
     ('zapo', 10, 'ZAPORIZHZHIA', 'REPORTED', 'FROM 5 DEC', 'RUS / UKR · WAR', 'Russia Offers a Local Truce from 5 Dec', 'A local ceasefire from Friday so crews can repair the plant’s last power line. The IAEA is mediating.', 'IAEA'),
     ('jerusalem', 11, 'JERUSALEM', 'REPORTED', 'DEADLINE NEARS', 'MIDDLE EAST · POLITICS', 'Eisenkot Races to Stitch a Coalition', 'The ex-military chief is close to forming a government. Bennett will not back a Joint List cabinet.', 'Washington Post'),
@@ -77,7 +80,7 @@ BRIEFS = [
     (15, 'Gaza', 'two MSF staff killed in a strike on a clinic.', 'MSF', 'MIDDLE EAST'),
     (16, 'West Bank', 'extremist settlers set fire to two churches.', 'AP', 'MIDDLE EAST'),
     (17, 'West Bank', 'the army demolishes six settler outposts.', 'Reuters', 'MIDDLE EAST'),
-    (18, 'Space', 'Clipper swings past Earth tonight, bound for Europa.', 'NASA', 'GLOBAL'),
+    (18, 'In orbit', 'NASA grows strawberries and melons in ISS-like chambers.', 'NASA', 'GLOBAL'),
     (19, 'China Sea', 'air patrols flown near Japan, combat-ready.', 'CNA', 'EAST ASIA'),
     (20, 'Beijing', 'China fights a US bid to move a treaty office to Chile.', 'Wire', 'GLOBAL'),
     (21, 'Beijing', 'Chinese cuisine wins UNESCO heritage status.', 'BBC', 'EAST ASIA'),
