@@ -1,6 +1,8 @@
-# Scene illustrations for THE SATURDAY LEDGER (news-image-20261128).
+# Scene illustrations for THE DAYMARK (news-image-20261203).
 # Each scene is drawn layered (sky / far / mid / foreground / detail) on a
-# 2x canvas and downscaled, so edges stay clean at judging size.
+# 2x canvas and downscaled, so edges stay clean at judging size. Only the
+# 14 scenes the slate pictures are kept here; the fork's unused scenes
+# from the 28 November edition were removed.
 from PIL import Image, ImageDraw
 
 SS = 2
