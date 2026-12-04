@@ -1,4 +1,4 @@
-"""THE DAYMARK - Thursday 3 December 2026, final front page (v7).
+"""THE DAYMARK - Thursday 3 December 2026, final front page (v12).
 
 The finished page is committed in this repository as entry.png.
 This program's whole job is to deliver that file, byte for byte,
